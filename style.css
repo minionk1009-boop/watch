@@ -1,0 +1,7 @@
+@charset "UTF-8";
+
+/* クラス名は目的に合った名前を付けよう */
+.wac-bg-secondry{
+    background:#7c2700;
+    color:#fff; /*カラーは略記している */ 
+}
